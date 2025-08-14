@@ -7,7 +7,7 @@ This wiki contains all the documentation for Deliverable 1 of the Project Integr
 1. [Introduction](1.-Introduction)  
 2. [References](2.-References)  
 3. [Specific Requirements](3.-Specific-requirements)  
-   - [3.1 Functions](3.1-Functions (FR))  
+   - [3.1 Functions](3.1-Functions )  
    - [3.2 Usability Requirements](3.2-Usability-requirements)  
    - [3.3 Logical Database Requirements](3.3-Logical-database-requirements)  
    - [3.4 Constraints](3.4-Constraints)  

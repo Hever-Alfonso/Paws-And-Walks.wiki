@@ -4,14 +4,14 @@ Welcome to the Paws & Walks project wiki.
 This wiki contains all the documentation for Deliverable 1 of the Project Integrator 1 course at Universidad EAFIT.
 
 ## 📚 Table of Contents
-1. [Introduction](1.-Introduction)  
-2. [References](2.-References)  
-3. [Specific Requirements](3.-Specific-requirements)  
-   - [3.1 Functions](3.1-Functions )  
-   - [3.2 Usability Requirements](3.2-Usability-requirements)  
-   - [3.3 Logical Database Requirements](3.3-Logical-database-requirements)  
-   - [3.4 Constraints](3.4-Constraints)  
-4. [Video](4.-Video)  
+1. [Introduction](1.-Introduction)
+2. [References](2.-References)
+3. [Specific Requirements](3.-Specific-requirements)
+   - [3.1 Functions](#31-functions)
+   - [3.2 Usability Requirements](#32-usability-requirements)
+   - [3.3 Logical Database Requirements](#33-logical-database-requirements)
+   - [3.4 Constraints](#34-constraints)
+4. [Video](4.-Video)
 5. [Project Management](5.-Project-management)
 
 ## 📖 Project Overview

@@ -6,6 +6,11 @@ This wiki contains all the documentation for Deliverable 1 of the Project Integr
 ## 📚 Table of Contents
 1. [Introduction](1.-Introduction)
    - [1.1 Product Perspective](#11-product-perspective)
+   - [1.2 Product Functions](#12-product-functions)
+   - [1.3 User Characteristics](#13-user-characteristics)
+   - [1.4 Constraints](#14-constraints)
+   - [1.5 Context Diagram](#15-context-diagram)
+   - [1.6 Actor Description](#16-actor-description)
 2. [References](2.-References)
 3. [Specific Requirements](3.-Specific-requirements)
    - [3.1 Functions](#31-functions)

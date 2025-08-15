@@ -5,6 +5,7 @@ This wiki contains all the documentation for Deliverable 1 of the Project Integr
 
 ## 📚 Table of Contents
 1. [Introduction](1.-Introduction)
+   - [1.1 Product Perspective](#11-product-perspective)
 2. [References](2.-References)
 3. [Specific Requirements](3.-Specific-requirements)
    - [3.1 Functions](#31-functions)

@@ -87,13 +87,50 @@ A short video (5–8 minutes) will present the team’s progress.
 
 ## 5. Project Management  
 
-- **Weekly Meetings:** Each member reports progress and obstacles.  
-- **Sprint Retrospective:**  
-  - *Continue doing* → Commit discipline & documentation.  
-  - *Start doing* → Task coordination before coding.  
-  - *Stop doing* → Last-minute untested code pushes.  
-- **Assignments:** Updated in the Wiki.  
-- **Requirements:** Status updated by sprint, with responsible members.  
+### Weekly Meetings  
+
+**Hever Andre Alfonso Jiménez**  
+- **Last week:** Participated in the meeting with the professor to review improvements and clarify how to start the development of the project. Started coding the repository and prepared Section 3 (Repository), including the initial `README.md` and `requirements.txt`.  
+- **This week:** Focused on coding to achieve the first MVP version of the platform. Completed Section 3 by finalizing repository documentation and testing the installation process.  
+- **Problems:** Uncertainty about which libraries to include in `requirements.txt` and the need to improve commit frequency among team members.  
+
+**Moises Arturo Vergara Garcés**  
+- **Last week:** Worked on Section 1.1 (Deployment Diagram), designing how the system would integrate servers, clients, and the database. Also joined the professor’s meeting to align on expectations.  
+- **This week:** Finalized the Deployment Diagram for Deliverable 2 and refined the explanation of the technologies used. Supported team members in aligning their diagrams.  
+- **Problems:** Some difficulties in choosing the right UML notation and tools to build the diagram. Needed extra coordination to make the diagram consistent with the other sections.  
+
+**Sebastián Rodríguez Bayona**  
+- **Last week:** Drafted Section 1.2 (Component Diagram), analyzing modules and dependencies. Compared it with the user stories to make sure functionality was represented.  
+- **This week:** Completed the Component Diagram with descriptions of each module. Also reviewed consistency between Sections 1.1, 1.2, and 1.3.  
+- **Problems:** At first, was unsure about the level of detail required in the diagram. Faced alignment challenges to ensure the diagram matched both the architecture and MVP.  
+
+**Sofía Vélez**  
+- **Last week:** Worked on Section 1.3 (Data Model), drafting the first version of the database schema. Helped in the creation of relationships between entities based on the backlog.  
+- **This week:** Completed the Relational Database Schema and verified that entities were consistent with the requirements. Supported Laura in connecting the mockups to the data flow.  
+- **Problems:** Encountered challenges when deciding which attributes to include in each entity and how to avoid redundancy.  
+
+**Laura Sofía Aceros**  
+- **Last week:** Worked on Section 2 (Mockups) alongside Sofía Vélez, focusing on the design of main screens like login, service requests, and sitter profiles. Participated in editing and organizing tasks for the deliverable.  
+- **This week:** Finalized the mockups with complete wireframes for the MVP prototype. Supported the integration of mockups with the database and repository documentation.  
+- **Problems:** Faced difficulties using some of the wireframing tools and in keeping track of feedback through the group chat.  
+
+---
+
+### Sprint Retrospective  
+
+- **Continue doing:** Keep updating the repository with commits, writing documentation, and holding weekly meetings.  
+- **Start doing:** Assign responsibilities earlier and focus on delivering an MVP in each sprint. Improve communication by using shared documents instead of only group chats.  
+- **Stop doing:** Avoid last-minute task division and stop relying only on general chats, since they cause confusion and loss of important details.  
+
+---
+
+### Assignments  
+Each class assignment was developed according to responsibilities and uploaded to the wiki as part of Deliverable 2.  
+
+---
+
+### Requirements  
+Requirements were updated for this sprint, with clear statuses, priorities, and responsible members documented.  
 
 ---
 

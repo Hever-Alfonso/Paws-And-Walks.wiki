@@ -85,7 +85,22 @@ A short video (5–8 minutes) will present the team’s progress.
 
 ---
 
-## 5. Project Management  
+## 5. Project Management
+
+📅 **Meeting date:** September 1, 2025  
+
+The team held an internal meeting to discuss the division of responsibilities for Deliverable 2 and to decide on the specific focus of each member.  
+- Moises worked on Section 1.1 (Deployment Diagram).  
+- Sebastián worked on Section 1.2 (Component Diagram).  
+- Sofía Vélez worked on Section 1.3 (Data Model).  
+- Laura worked on Section 2 (Mockups).  
+- Hever worked on Section 3 (Repository).  
+- All members collaborated on Sections 4 (Video) and 5 (Project Management).  
+
+This meeting helped us align on priorities, clarify responsibilities, and plan the workload for the sprint.
+
+<img width="2880" height="1800" alt="image" src="https://github.com/user-attachments/assets/ef5771e7-7380-4910-ba64-da7f98e6d6c1" />
+  
 
 ### Weekly Meetings  
 

@@ -1,5 +1,3 @@
-# Deliverable 2 – Solution Design & Functionality Preview  
-
 ## 1. Architecture & Data  
 
 ### 1.1 Deployment Diagram  

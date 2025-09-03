@@ -1,14 +1,14 @@
 ## 1. Architecture & Data  
 
 ### 1.1 Deployment Diagram  
-The following diagram illustrates the integration of the different system components, including the web application, the database, and the client devices.  
+The Deployment Diagram illustrates the integration of the system’s core components: the Django web application, the relational database, and the client devices.  
 
 **Technologies used:**  
-- **Frontend:** HTML, CSS, Bootstrap, JavaScript  
+- **Frontend:** HTML, CSS, Bootstrap 5, JavaScript  
 - **Backend:** Django (Python 3.13)  
-- **Database:** PostgreSQL  
-- **Hosting:** Heroku (development: localhost)  
-- **Version Control:** GitHub  
+- **Database:** SQLite (development), PostgreSQL (production)  
+- **Hosting:** Localhost (development), planned deployment on Heroku  
+- **Version Control:** GitHub (team collaboration, commit conventions)  
 
 👉 *Deployment Diagram will be added here*  
 
@@ -18,11 +18,11 @@ The following diagram illustrates the integration of the different system compon
 This diagram represents the main software modules and their dependencies.  
 
 **Main modules:**  
-- **Authentication Module** – manages login, logout, and registration (restricted to `@eafit.edu.co`).  
-- **User Management** – stores and updates profiles of owners and sitters.  
-- **Service Management** – creates, edits, and deletes service requests.  
-- **Search & Matching** – filters available sitters based on price and availability.  
-- **Reviews & Feedback** – allows owners to leave comments about sitters.  
+- **Authentication & Registration** – manages login, logout, and signup, enforcing institutional email (`@eafit.edu.co`) and password policy.  
+- **User Management** – stores and updates profiles of sitters and owners (bio, photo, contact info).  
+- **Service Management** – sitters configure the services they offer (type, price in COP) and owners request services. Supports add, update, and delete.  
+- **Search & Matching** – lists available sitters with filtering by service and price.  
+- **Reviews & Ratings** – owners leave feedback on sitters, with restriction preventing sitters from reviewing themselves.  
 
 👉 *Component Diagram will be added here*  
 
@@ -32,10 +32,10 @@ This diagram represents the main software modules and their dependencies.
 The Relational Database Schema (RDS) defines the logical structure of the system.  
 
 **Main entities:**  
-- **User** (`id`, `name`, `email`, `password`, `role`)  
-- **Pet** (`id`, `name`, `type`, `owner_id`)  
+- **User** (`id`, `username`, `email`, `password`, `role`)  
+- **SitterProfile** (`id`, `bio`, `photo`, `availability`, `user_id`)  
+- **SitterService** (`id`, `service_type`, `price_cop`, `profile_id`)  
 - **ServiceRequest** (`id`, `service_type`, `description`, `price`, `status`, `owner_id`)  
-- **SitterProfile** (`id`, `bio`, `photo`, `price_range`, `availability`, `user_id`)  
 - **Review** (`id`, `rating`, `comment`, `owner_id`, `sitter_id`)  
 
 👉 *Entity–Relationship Diagram will be added here*  
@@ -48,10 +48,11 @@ Mockups illustrate the main views of the platform.
 
 **Screens included:**  
 1. **Home Page** – general navigation.  
-2. **Login & Register** – validation of university email.  
+2. **Login & Register** – validation of institutional email (`@eafit.edu.co`).  
 3. **Service Request Form** – owners request dog walking/sitting services.  
 4. **Sitters List** – available sitters with photo, bio, and price.  
-5. **Profile Page** – sitter profile with reviews.  
+5. **Profile Page** – sitter profile with reviews and ratings.  
+6. **Manage Services (NEW)** – sitters configure the services they offer (add, update price in COP, delete).  
 
 👉 *Screenshots or wireframes will be added here*  
 

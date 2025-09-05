@@ -1,4 +1,4 @@
-## 1. Architecture & Data  
+![alt](url)## 1. Architecture & Data  
 
 ### 1.1 Deployment Diagram  
 The Deployment Diagram illustrates the integration of the system’s core components: the Django web application, the relational database, and the client devices.  
@@ -29,16 +29,22 @@ This diagram represents the main software modules and their dependencies.
 ---
 
 ### 1.3 Data Model  
-The Relational Database Schema (RDS) defines the logical structure of the system.  
+The Relational Database Schema (RDS) defines the logical structure of the system. Organizes vital information about owners, caregivers, pets and services within the platform.
 
 **Main entities:**  
-- **User** (`id`, `username`, `email`, `password`, `role`)  
-- **SitterProfile** (`id`, `bio`, `photo`, `availability`, `user_id`)  
-- **SitterService** (`id`, `service_type`, `price_cop`, `profile_id`)  
-- **ServiceRequest** (`id`, `service_type`, `description`, `price`, `status`, `owner_id`)  
-- **Review** (`id`, `rating`, `comment`, `owner_id`, `sitter_id`)  
+- **User** 
+- **Pet** 
+- **SitterProfile** 
+- **ServiceRequest** 
+- **ServicePricing** 
+- **TimeBlock**  
+- **Rating** 
 
-👉 *Entity–Relationship Diagram will be added here*  
+
+<img width="1000" height="900" alt="Data Model" src="https://github.com/user-attachments/assets/07b18451-dc40-4894-8eac-cd470c7d9ede" />
+
+
+
 
 ---
 

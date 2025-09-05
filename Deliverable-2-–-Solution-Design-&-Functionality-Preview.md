@@ -82,13 +82,13 @@ Mockups illustrate the main views of the platform.
 A short video (5–8 minutes) will present the team’s progress.  
 
 **Video structure:**  
-1. **Team and problem situation** (~1 min)  
-2. **Solution design** (~2 min)  
-3. **User stories committed for the Sprint** (~1 min)  
-4. **Implementation demo** (~3 min)  
-5. **Closing & Next steps** (~1 min)  
+1. **Team and problem situation** (~1 min)  Sofía
+2. **Solution design** (~2 min)  Moises y Sebastián
+3. **User stories committed for the Sprint** (~1 min)  Hever
+4. **Implementation demo** (~3 min)  Hever
+5. **Closing & Next steps** (~1 min)  Laura
 
-👉 *YouTube link will be added here*  
+📹 [Paws&Walks Video](https://drive.google.com/file/d/1bIf_ZHOl7QvYbjaHy1E7SFjcNVpll7mZ/view?usp=drive_link) 
 
 ---
 

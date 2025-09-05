@@ -24,7 +24,7 @@ This diagram represents the main software modules and their dependencies.
 - **Search & Matching** – lists available sitters with filtering by service and price.  
 - **Reviews & Ratings** – owners leave feedback on sitters, with restriction preventing sitters from reviewing themselves.  
 
-👉 *Component Diagram will be added here*  
+<img width="813" height="567" alt="image" src="https://github.com/user-attachments/assets/abea837c-34c2-4f49-b122-84938fd7e078" /> 
 
 ---
 

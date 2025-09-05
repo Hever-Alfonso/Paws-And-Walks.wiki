@@ -62,6 +62,12 @@ Mockups illustrate the main views of the platform.
 
 👉 *Screenshots or wireframes will be added here*  
 
+<img width="778" height="755" alt="Captura de pantalla 2025-08-14 203739" src="https://github.com/user-attachments/assets/244a4025-50df-4f3a-b3e1-dac26ea2c83e" />
+<img width="704" height="844" alt="Captura de pantalla 2025-08-14 203800" src="https://github.com/user-attachments/assets/14f4eba9-c8bd-43ec-a5d7-519640e48dd8" />
+<img width="766" height="1027" alt="Captura de pantalla 2025-08-14 203829" src="https://github.com/user-attachments/assets/f86e3671-2a00-48e2-9200-15b8be1dd635" />
+<img width="761" height="836" alt="Captura de pantalla 2025-08-14 203841" src="https://github.com/user-attachments/assets/a0fb41ce-f3f6-4b77-a161-27231d06e163" />
+<img width="846" height="868" alt="Captura de pantalla 2025-08-14 203859" src="https://github.com/user-attachments/assets/225655e2-505d-4358-86ee-8151b32d5591" />
+
 ---
 
 ## 3. Repository  

@@ -10,7 +10,7 @@ The Deployment Diagram illustrates the integration of the system’s core compon
 - **Hosting:** Localhost (development), planned deployment on Heroku  
 - **Version Control:** GitHub (team collaboration, commit conventions)  
 
-👉 *Deployment Diagram will be added here*  
+<img width="1236" height="947" alt="image" src="https://github.com/user-attachments/assets/40310905-000f-4d45-9fc6-99c711f8b722" />  
 
 ---
 

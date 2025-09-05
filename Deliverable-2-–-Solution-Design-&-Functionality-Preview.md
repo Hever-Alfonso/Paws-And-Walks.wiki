@@ -1,4 +1,4 @@
-![alt](url)## 1. Architecture & Data  
+## 1. Architecture & Data  
 
 ### 1.1 Deployment Diagram  
 The Deployment Diagram illustrates the integration of the system’s core components: the Django web application, the relational database, and the client devices.  

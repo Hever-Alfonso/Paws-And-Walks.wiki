@@ -67,7 +67,7 @@ Mockups illustrate the main views of the platform.
 <img width="654" height="815" alt="image" src="https://github.com/user-attachments/assets/cf2c4ad3-d1ac-4a6c-a160-d05495e39776" />
 <img width="782" height="930" alt="image" src="https://github.com/user-attachments/assets/5efa4bec-86a1-4689-96f6-74e9921f8b25" />
 
-
+The mockup will be available also in this link: https://miro.com/app/board/uXjVJTpjTU8=/
 ---
 
 ## 3. Repository  

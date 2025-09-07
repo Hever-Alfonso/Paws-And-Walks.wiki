@@ -60,13 +60,13 @@ Mockups illustrate the main views of the platform.
 5. **Profile Page** – sitter profile with reviews and ratings.  
 6. **Manage Services (NEW)** – sitters configure the services they offer (add, update price in COP, delete).  
 
-👉 *Screenshots or wireframes will be added here*  
 
-<img width="778" height="755" alt="Captura de pantalla 2025-08-14 203739" src="https://github.com/user-attachments/assets/244a4025-50df-4f3a-b3e1-dac26ea2c83e" />
-<img width="704" height="844" alt="Captura de pantalla 2025-08-14 203800" src="https://github.com/user-attachments/assets/14f4eba9-c8bd-43ec-a5d7-519640e48dd8" />
-<img width="766" height="1027" alt="Captura de pantalla 2025-08-14 203829" src="https://github.com/user-attachments/assets/f86e3671-2a00-48e2-9200-15b8be1dd635" />
-<img width="761" height="836" alt="Captura de pantalla 2025-08-14 203841" src="https://github.com/user-attachments/assets/a0fb41ce-f3f6-4b77-a161-27231d06e163" />
-<img width="846" height="868" alt="Captura de pantalla 2025-08-14 203859" src="https://github.com/user-attachments/assets/225655e2-505d-4358-86ee-8151b32d5591" />
+
+<img width="1144" height="854" alt="image" src="https://github.com/user-attachments/assets/c4ee97cb-832b-49b4-bd05-d6c358bcf30c" />
+<img width="720" height="841" alt="image" src="https://github.com/user-attachments/assets/dbf7b178-5cbd-4d95-8670-659edf956ee2" />
+<img width="654" height="815" alt="image" src="https://github.com/user-attachments/assets/cf2c4ad3-d1ac-4a6c-a160-d05495e39776" />
+<img width="782" height="930" alt="image" src="https://github.com/user-attachments/assets/5efa4bec-86a1-4689-96f6-74e9921f8b25" />
+
 
 ---
 

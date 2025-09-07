@@ -50,7 +50,7 @@ The Relational Database Schema (RDS) defines the logical structure of the system
 
 ## 2. Mockups  
 
-Mockups illustrate the main views of the platform.  
+Mockups illustrate the main views of the platform.  Each illustration will have its description placed at the bottom.
 
 **Screens included:**  
 1. **Home Page** – general navigation.  

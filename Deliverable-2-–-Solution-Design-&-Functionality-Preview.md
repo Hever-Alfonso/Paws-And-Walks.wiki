@@ -67,7 +67,7 @@ Mockups illustrate the main views of the platform.
 <img width="654" height="815" alt="image" src="https://github.com/user-attachments/assets/cf2c4ad3-d1ac-4a6c-a160-d05495e39776" />
 <img width="782" height="930" alt="image" src="https://github.com/user-attachments/assets/5efa4bec-86a1-4689-96f6-74e9921f8b25" />
 
- [Click here to have a better view of the mockup](https://miro.com/app/board/uXjVJTpjTU8=/)
+ [Click here to have a better view of the mockup](https://miro.com/welcomeonboard/TVJmSTBPL2FCSm1EU0kvRm5OK1lGdG51Mm95K2o5bnJ4RnB4Sm5SVUJ1VStYOU9BbndVcE1ocm42SXN4ck9hR1pTdUJpNjgyUTVEZXJ6UHlRTGVuVndFdjlpODZsNjk1S0dydjhwZEppRzhxSjZGbUhQdDlxakowemJUaWt0ekZhWWluRVAxeXRuUUgwWDl3Mk1qRGVRPT0hdjE=?share_link_id=17399367271)
 
 ---
 

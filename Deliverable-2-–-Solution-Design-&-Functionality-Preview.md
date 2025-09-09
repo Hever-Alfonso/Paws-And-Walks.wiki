@@ -76,11 +76,8 @@ Mockups illustrate the main views of the platform.  **Each illustration will hav
 🔗 [Paws & Walks GitHub Repository](https://github.com/Hever-Alfonso/Paws-And-Walks)  
 
 **Commit conventions:**  
-- Each team member must contribute with commits.  
-- Messages must be clear and descriptive.  
-- Examples:  
-  - `git commit -m "Added sitter model and initial migration"`  
-  - `git commit -m "Implemented service request creation form"`  
+<img width="1437" height="778" alt="image" src="https://github.com/user-attachments/assets/7802b2ee-6efc-4263-9e74-9b7456c5bff5" />
+In this case, the people responsible for making commits to the repository were Hever Alfonso and Sofía Vélez, since we were in charge of carrying out the initial implementations of the project (MVP) to meet the delivery objective. The work of the other team members is reflected in the different sections of the wiki.  
 
 ---
 

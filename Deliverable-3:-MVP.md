@@ -102,18 +102,115 @@ Include updated requirements with acceptance criteria, status, assigned tasks, a
 *(Insert table or link to GitHub Projects board)*
 
 ### 5.2 Weekly Meetings
-Summarize weekly meeting logs:
-- What did you do last week?  
-- What will you do this week?  
-- Any obstacles?  
+
+# Project Management
+
+## Meeting date: October 10, 2025
+
+The team held an internal meeting to define priorities for **Deliverable 3 (MVP)**, focusing on the integration of **AI features**, usability improvements, and documentation updates. Each member was assigned responsibilities aligned with their previous work while incorporating new sprint goals.
+
+- **Moises Arturo Vergara Garcés** worked on **Section 1.1 (Deployment Diagram)**, updating the architecture to include the AI module and API communication layer.
+- **Sebastián Rodríguez Bayona** worked on **Section 1.2 (Component Diagram)**, integrating the new AI components and clarifying interactions between backend services.
+- **Sofía Vélez** worked on **Section 1.3 (Data Model)**, expanding the relational schema to support user activity tracking and AI feedback storage.
+- **Laura Sofía Aceros** worked on **Section 2 (Corporate Image & UI Design)**, refining mockups and ensuring that branding elements were consistent across AI-assisted interfaces.
+- **Hever Andre Alfonso Jiménez** worked on **Section 3 (Repository)**, implementing backend logic for the MVP, documenting the installation process, and integrating the AI functionality into the core project.
+- **All members** collaborated on **Sections 4 (Usability & Acceptance Testing)** and **5 (Project Management)** to evaluate user interactions with the AI-enhanced features and plan the sprint delivery.
+
+This meeting helped the team align goals, clarify responsibilities, and ensure a smooth delivery of the MVP with the new AI component fully integrated.
+ 
 
 *(Attach screenshots or meeting notes as needed.)*
 
+## Weekly Meetings
+
+### Hever Andre Alfonso Jiménez
+- **Last week:** Led the repository integration of the AI-based feature, connecting the backend to the trained model for intelligent recommendations. Reviewed pull requests and updated documentation for the MVP setup.
+- **This week:** Focused on debugging the AI endpoints, validating model responses, and ensuring seamless user experience during testing. Coordinated the final deployment of the MVP.
+- **Problems:** Some latency issues in AI inference during local testing. Needed to optimize model loading and response time.
+
+---
+
+### Moises Arturo Vergara Garcés
+- **Last week:** Revised the **Deployment Diagram** to include the AI service node and ensure consistency with the new architecture. Collaborated with Hever on defining the backend-to-AI communication flow.
+- **This week:** Finalized the deployment details and environment configurations (Docker and environment variables) for stable AI interaction.
+- **Problems:** Faced version conflicts between dependencies used by the AI service and the main API.
+
+---
+
+### Sebastián Rodríguez Bayona
+- **Last week:** Updated the **Component Diagram** to reflect modular communication between the AI component and other backend modules. Defined clearer data flow among components.
+- **This week:** Documented each component’s responsibility, focusing on scalability and reusability for future features.
+- **Problems:** Encountered ambiguity in how to represent the AI connector component in UML notation, which required further alignment with the professor’s guidelines.
+
+---
+
+### Sofía Vélez
+- **Last week:** Extended the **Relational Database Schema** to store AI feedback data, logs, and user interaction results. Supported Hever by preparing datasets used for model validation.
+- **This week:** Validated relational integrity across new AI-related tables and updated ER diagrams accordingly.
+- **Problems:** Faced challenges in linking AI-related data without introducing redundancy or overfitting risks.
+
+---
+
+### Laura Sofía Aceros
+- **Last week:** Improved the **mockups** to showcase AI interaction points (suggestions, chat prompts, or recommendations). Updated UI components to align with the brand identity.
+- **This week:** Conducted usability testing sessions focusing on AI interaction clarity and user comprehension.
+- **Problems:** Users found some AI prompts unclear; adjustments to copywriting and interface flow were needed.
+
+---
+
+## Sprint Retrospective
+
+- **Continue doing:**  
+  Keep maintaining clear documentation and frequent commits. Continue integrating AI capabilities in small, testable increments and validate user experience improvements through feedback.
+
+- **Start doing:**  
+  Automate AI testing through mock datasets and unit tests. Start performing continuous integration checks to ensure model stability during deployment.
+
+- **Stop doing:**  
+  Avoid last-minute merges without review. Prevent isolated work on AI features; ensure all integrations are reviewed collectively to maintain consistency.
+
+---
+
+## Assignments
+Each team member completed their assigned sections from the backlog for Deliverable 3. Tasks were expanded to include AI-related updates, ensuring that the MVP integrates intelligent responses and data-driven interactions.
+
+---
+
+## Requirements
+All user stories were reviewed and updated according to Deliverable 3 objectives.  
+Statuses were adjusted to reflect:
+- Completed: Core MVP functionality and AI integration.  
+- In progress: Usability refinements and performance tuning.  
+- Pending: Optional advanced AI features to be developed in future iterations.
+
+All updates were synchronized with the GitHub Project board and validated with the Product Owner during review.
+
+
 ### 5.3 Retrospective
-Document the Sprint Retrospective:
-- What should we **continue doing** (best practices)?  
-- What should we **start doing** (improvements)?  
-- What should we **stop doing** (problems or bottlenecks)?  
+After completing the Sprint Review for **Deliverable 3 (MVP)**, the team conducted a retrospective session to reflect on the progress achieved, identify improvement opportunities, and discuss lessons learned during the integration of the AI module and the refinement of the platform.
+
+#### Continue Doing
+- Keep maintaining constant communication through weekly meetings and progress reports.  
+- Continue documenting commits clearly and using meaningful messages to ensure traceability.  
+- Maintain collaborative testing and peer reviews, especially when implementing new features or updating shared modules.  
+- Keep improving the AI integration pipeline to ensure the system provides relevant and consistent results.  
+
+#### Start Doing
+- Begin automating test cases for both AI features and core modules to reduce manual validation effort.  
+- Start integrating user analytics tools to measure how users interact with the AI features and improve model accuracy over time.  
+- Enhance cross-functional reviews (design–backend–AI) to ensure alignment and reduce inconsistencies in future iterations.  
+- Plan shorter development cycles to test and iterate faster on AI-driven features.  
+
+#### Stop Doing
+- Stop postponing documentation updates until the end of the sprint; instead, document changes as they happen.  
+- Avoid last-minute merges or unreviewed pull requests to minimize deployment conflicts.  
+- Eliminate isolated work on AI logic; ensure all implementations are shared and reviewed collaboratively.  
+- Reduce over-dependence on synchronous meetings — rely more on asynchronous updates through GitHub and shared dashboards.  
+
+---
+
+**Summary:**  
+This retrospective allowed the team to identify clear priorities for continuous improvement. The integration of the AI module represented a major milestone for the MVP, and the team agreed to focus future efforts on automation, analytics, and consistent documentation to improve performance and maintainability across all project components.  
 
 ---
 

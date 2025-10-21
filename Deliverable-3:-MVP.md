@@ -49,10 +49,84 @@ Provide all brand identity elements integrated into your MVP.
 **Color Palette:** *(Show hex codes or swatches)*  
 **UI Evidence:** *(Insert screenshots showing brand integration)* 
 
-Brand Identity
+# **2. Corporate Image**
 
-Paws & Walks represents trust, companionship, and care — values that reflect our mission to connect pet owners with reliable walkers and caregivers through a secure, friendly, and transparent platform.
-Our brand identity is designed to evoke empathy, warmth, and professionalism while maintaining a clean and modern look that fits our digital-first environment. 
+## **Brand Identity**
+
+**Paws & Walks** represents trust, companionship, and care — values that reflect our mission to connect pet owners with reliable walkers and caregivers through a secure, friendly, and transparent platform.  
+Our brand identity evokes empathy, warmth, and professionalism while maintaining a clean, modern look suitable for our digital environment.
+
+---
+
+## **Logo**
+
+![Paws & Walks Logo](../assets/Logo_PW.jpeg)
+
+Our logo combines the figures of a **dog and a cat** in a minimalist, continuous line that symbolizes connection and harmony between pets and humans.  
+Its simple geometry and balanced proportions make it easily adaptable across digital and printed materials (website, social media, documentation, etc.).
+
+**Logo Type:** Combination mark (isotype + logotype)
+
+**Usage Guidelines:**
+- ✅ Use the logo on light backgrounds.  
+- ⚠️ Do not stretch, recolor, or apply effects.  
+- 🖤 Use the monochrome version for dark backgrounds.
+
+---
+
+## **Slogan**
+
+> **“Connecting Paws with Trust.”**
+
+This slogan summarizes our brand purpose — building a reliable bridge between pet owners and caregivers through technology and community trust.
+
+---
+
+## **Color Palette**
+
+Our color palette conveys friendliness, reliability, and calmness — key traits of a pet care service.
+
+| **Color** | **HEX Code** | **Meaning / Usage** |
+|------------|---------------|--------------------|
+| 🐾 **Soft Beige** | `#F6F1E7` | Background tone symbolizing warmth and simplicity. |
+| ⚫ **Charcoal Black** | `#2E2E2E` | Main text and typography for strong contrast and readability. |
+| 🤎 **Warm Brown** | `#A47551` | Accent color representing natural connection and trust. |
+| 🌿 **Sage Green** | `#8DA47E` | Secondary color for highlights and buttons, symbolizing calm and care. |
+
+---
+
+## **Typography**
+
+Our typography system ensures readability and brand consistency.
+
+- **Headings:** *Pacifico Regular* — friendly and approachable.  
+- **Body Text:** *Avenir Book* — clean and modern, ideal for long text and UI components.
+
+---
+
+## **Integration in Product Interfaces**
+
+The **Paws & Walks** identity is consistently applied throughout the platform:
+
+- The **logo** is visible in the header and login screens.  
+- The **color palette** defines the interface elements such as buttons and alerts.  
+- **Typography** ensures a cohesive experience across all screens.  
+- The **slogan** appears in the landing page and marketing materials.
+
+**Example Screenshots:**  
+*(Replace these paths with your actual image URLs once uploaded to your repository.)*
+
+![Home Page](../assets/home_screenshot.png)  
+![Login Page](../assets/login_screenshot.png)  
+![Service Request Page](../assets/service_request.png)  
+![Profile Page](../assets/profile_screenshot.png)
+
+---
+
+## **Summary**
+
+The **Corporate Image** of *Paws & Walks* unifies the visual and emotional identity of the project.  
+Through its minimalist logo, warm color palette, and friendly typography, the brand communicates its core values — **trust, care, and connection** — creating a reliable space for pet owners and caregivers alike.
 
 ---
 

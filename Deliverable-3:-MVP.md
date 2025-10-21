@@ -131,6 +131,7 @@ Ultimately, the test sought to validate the overall usability, functional stabil
 
 ### 4.2 User Context
 **Target User Profile**
+
 The main users of Paws & Walks are pet owners and caregivers (walkers or sitters) between 20 and 45 years old, with moderate experience using digital platforms and regular access to the internet through smartphones or computers.
 They are typically students or professionals living in urban areas, looking for trustworthy, easy-to-use, and friendly ways to manage pet care services.
 
@@ -142,6 +143,7 @@ Laura, a caregiver, reviews the request, accepts it, and communicates with Sebas
 This scenario allows testing of the MVP’s core functions: user registration, posting requests, chat interaction, scheduling, and submitting reviews.
 
 **Environment**
+
 Testing was performed in a controlled environment using laptops and smartphones with stable internet access.
 Participants alternated between pet owner and caregiver roles to evaluate usability from both perspectives.
 

@@ -49,16 +49,16 @@ Provide all brand identity elements integrated into your MVP.
 **Color Palette:** *(Show hex codes or swatches)*  
 **UI Evidence:** *(Insert screenshots showing brand integration)* 
 
-# **2. Corporate Image**
+## **2. Corporate Image**
 
-## **Brand Identity**
+### **Brand Identity**
 
 **Paws & Walks** represents trust, companionship, and care — values that reflect our mission to connect pet owners with reliable walkers and caregivers through a secure, friendly, and transparent platform.  
 Our brand identity evokes empathy, warmth, and professionalism while maintaining a clean, modern look suitable for our digital environment.
 
 ---
 
-## **Logo**
+### **Logo**
 ![Logo_PW](https://github.com/user-attachments/assets/8f1253c7-d494-4aa6-ad70-472c87c2e687)
 
 Our logo combines the figures of a **dog and a cat** in a minimalist, continuous line that symbolizes connection and harmony between pets and humans.  
@@ -73,7 +73,7 @@ Its simple geometry and balanced proportions make it easily adaptable across dig
 
 ---
 
-## **Slogan**
+### **Slogan**
 
 > **“Connecting Paws with Trust.”**
 
@@ -81,7 +81,7 @@ This slogan summarizes our brand purpose — building a reliable bridge between 
 
 ---
 
-## **Color Palette**
+### **Color Palette**
 
 Our color palette conveys friendliness, reliability, and calmness — key traits of a pet care service.
 
@@ -94,7 +94,7 @@ Our color palette conveys friendliness, reliability, and calmness — key traits
 
 ---
 
-## **Typography**
+### **Typography**
 
 Our typography system ensures readability and brand consistency.
 
@@ -103,7 +103,7 @@ Our typography system ensures readability and brand consistency.
 
 ---
 
-## **Integration in Product Interfaces**
+### **Integration in Product Interfaces**
 
 The **Paws & Walks** identity is consistently applied throughout the platform:
 
@@ -122,7 +122,7 @@ The **Paws & Walks** identity is consistently applied throughout the platform:
 
 ---
 
-## **Summary**
+### **Summary**
 
 The **Corporate Image** of *Paws & Walks* unifies the visual and emotional identity of the project.  
 Through its minimalist logo, warm color palette, and friendly typography, the brand communicates its core values — **trust, care, and connection** — creating a reliable space for pet owners and caregivers alike.

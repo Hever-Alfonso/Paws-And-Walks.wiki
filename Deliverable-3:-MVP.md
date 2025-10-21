@@ -113,8 +113,6 @@ Confirm that the repository meets all technical documentation and dependency req
 
 ## 4. Usability and Acceptance Testing Plan
 
-## 4. Usability and Acceptance Testing Plan
-
 ### 4.1 Objective
 
 The main objective of this test was to verify that *Paws & Walks* provides an intuitive, reliable, and engaging experience for users seeking or offering pet care services.

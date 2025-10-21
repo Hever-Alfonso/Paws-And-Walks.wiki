@@ -248,50 +248,43 @@ Responses were collected informally and discussed collaboratively to identify im
 
 ---
 
-### 4.7 Results and Analysis
 
-The usability test was conducted internally by the project team members, since Paws & Walks has not yet been deployed to external users.
-Each member participated in both roles — as a pet owner and as a caregiver — to simulate realistic interactions and evaluate the platform’s overall usability from different perspectives.
+### **4.7 Results and Analysis**
 
-Strengths Identified
+The usability test was conducted **internally by the project team members**, since *Paws & Walks* has not yet been deployed to external users.
+Each member participated in both roles — as a **pet owner** and as a **caregiver** — to simulate realistic interactions and evaluate the platform’s overall usability from different perspectives.
 
-The AI assistant was one of the most valued features: team members found its answers accurate, clear, and context-aware regarding pet information.
+**Strengths Identified**
 
-The service-request workflow proved intuitive and quick to complete.
+* The **AI assistant** was one of the most valued features: team members found its answers accurate, clear, and context-aware regarding pet information.
+* The **service-request workflow** proved intuitive and quick to complete.
+* **Caregiver profiles** displayed information clearly, especially pricing and ratings.
+* The **registration process** worked smoothly with no functional errors.
 
-Caregiver profiles displayed information clearly, especially pricing and ratings.
+**Areas for Improvement**
 
-The registration process worked smoothly with no functional errors.
+* The *“Schedule Appointment”* button needs greater visibility on smaller screens.
+* The *“Leave a Review”* option was not immediately intuitive to find after completing a service.
+* The chat currently lacks **image-sending capability**, which several members attempted to use naturally.
+* The team also suggested adding **read receipts** to confirm that messages have been viewed.
 
-Areas for Improvement
+**Notable Team Feedback**
 
-The “Schedule Appointment” button needs greater visibility on smaller screens.
+> “The assistant gave helpful and friendly advice about pet care.”
+> “Posting a request felt fast and straightforward.”
+> “It would improve the experience if we could send pet pictures through the chat.”
 
-The “Leave a Review” option was not immediately intuitive to find after completing a service.
+**Summary**
 
-The chat currently lacks image-sending capability, which several members attempted to use naturally.
-
-The team also suggested adding read receipts to confirm that messages have been viewed.
-
-Notable Team Feedback
-
-“The assistant gave helpful and friendly advice about pet care.”
-“Posting a request felt fast and straightforward.”
-“It would improve the experience if we could send pet pictures through the chat.”
-
-Summary
-
-Tested by: internal development team only
-
-Task completion rate: 100 % (all members completed the assigned tasks)
-
-Average completion time: under 2 minutes per action
-
-Reported issues: minor UI-visibility problems; no backend or logic errors detected
+* **Tested by:** internal development team only
+* **Task completion rate:** 100 % (all members completed the assigned tasks)
+* **Average completion time:** under 2 minutes per action
+* **Reported issues:** minor UI-visibility problems; no backend or logic errors detected
 
 These internal tests confirmed that the system is stable, responsive, and ready for external user testing once deployed.
 
 The feedback gathered from team observations will guide the next iteration, focusing on improving the chat interface and enhancing task visibility.
+
 
 ---
 

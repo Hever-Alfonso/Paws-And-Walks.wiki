@@ -47,7 +47,12 @@ Provide all brand identity elements integrated into your MVP.
 **Logo:** *(Insert image)*  
 **Slogan:** “…”  
 **Color Palette:** *(Show hex codes or swatches)*  
-**UI Evidence:** *(Insert screenshots showing brand integration)*  
+**UI Evidence:** *(Insert screenshots showing brand integration)* 
+
+Brand Identity
+
+Paws & Walks represents trust, companionship, and care — values that reflect our mission to connect pet owners with reliable walkers and caregivers through a secure, friendly, and transparent platform.
+Our brand identity is designed to evoke empathy, warmth, and professionalism while maintaining a clean and modern look that fits our digital-first environment. 
 
 ---
 

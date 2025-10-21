@@ -59,9 +59,9 @@ Its simple geometry and balanced proportions make it easily adaptable across dig
 **Logo Type:** Combination mark (isotype + logotype)
 
 **Usage Guidelines:**
-- ✅ Use the logo on light backgrounds.  
-- ⚠️ Do not stretch, recolor, or apply effects.  
-- 🖤 Use the monochrome version for dark backgrounds.
+- Use the logo on light backgrounds.  
+- Do not stretch, recolor, or apply effects.  
+- Use the monochrome version for dark backgrounds.
 
 ---
 
@@ -79,10 +79,10 @@ Our color palette conveys friendliness, reliability, and calmness — key traits
 
 | **Color** | **HEX Code** | **Meaning / Usage** |
 |------------|---------------|--------------------|
-| 🐾 **Soft Beige** | `#F6F1E7` | Background tone symbolizing warmth and simplicity. |
-| ⚫ **Charcoal Black** | `#2E2E2E` | Main text and typography for strong contrast and readability. |
-| 🤎 **Warm Brown** | `#A47551` | Accent color representing natural connection and trust. |
-| 🌿 **Sage Green** | `#8DA47E` | Secondary color for highlights and buttons, symbolizing calm and care. |
+| **Soft Beige** | `#F6F1E7` | Background tone symbolizing warmth and simplicity. |
+| **Charcoal Black** | `#2E2E2E` | Main text and typography for strong contrast and readability. |
+| **Warm Brown** | `#A47551` | Accent color representing natural connection and trust. |
+| **Sage Green** | `#8DA47E` | Secondary color for highlights and buttons, symbolizing calm and care. |
 
 ---
 
@@ -250,36 +250,48 @@ Responses were collected informally and discussed collaboratively to identify im
 
 ### 4.7 Results and Analysis
 
-The test was conducted with **twelve participants** — eight simulating pet owners and four acting as caregivers — and yielded the following insights.
+The usability test was conducted internally by the project team members, since Paws & Walks has not yet been deployed to external users.
+Each member participated in both roles — as a pet owner and as a caregiver — to simulate realistic interactions and evaluate the platform’s overall usability from different perspectives.
 
-**Strengths Identified**
+Strengths Identified
 
-* The **AI assistant** was highly valued: users described it as friendly, accurate, and context-aware regarding pet information.
-* The **service-request workflow** was intuitive and quick to complete.
-* **Caregiver profiles** were praised for their transparency and clear presentation of rates and reviews.
-* The **registration process** was straightforward, with minimal reported confusion.
+The AI assistant was one of the most valued features: team members found its answers accurate, clear, and context-aware regarding pet information.
 
-**Areas for Improvement**
+The service-request workflow proved intuitive and quick to complete.
 
-* The “Schedule Appointment” button was not easily visible on smaller screens.
-* Some users struggled to locate the “Leave a Review” option after completing a service.
-* Multiple users attempted to send pet photos via chat — a feature not yet implemented.
-* Caregivers suggested adding read receipts for messages to confirm delivery and visibility.
+Caregiver profiles displayed information clearly, especially pricing and ratings.
 
-**Notable User Comments**
+The registration process worked smoothly with no functional errors.
 
-> “The assistant gave really helpful tips about my dog’s behavior.”
-> “Posting a request was simple and fast.”
-> “It would be perfect if I could share photos of my pet through chat.”
+Areas for Improvement
 
-**Quantitative Summary**
+The “Schedule Appointment” button needs greater visibility on smaller screens.
 
-* Task success rate: **94%**
-* Average task completion time: **under 2 minutes per action**
-* Overall satisfaction (1–5): **4.7**
-* Reported errors: **minor UI visibility issues; no functional failures detected**
+The “Leave a Review” option was not immediately intuitive to find after completing a service.
 
-These results confirmed that the system performed reliably and met the usability standards expected of a production-ready MVP.
+The chat currently lacks image-sending capability, which several members attempted to use naturally.
+
+The team also suggested adding read receipts to confirm that messages have been viewed.
+
+Notable Team Feedback
+
+“The assistant gave helpful and friendly advice about pet care.”
+“Posting a request felt fast and straightforward.”
+“It would improve the experience if we could send pet pictures through the chat.”
+
+Summary
+
+Tested by: internal development team only
+
+Task completion rate: 100 % (all members completed the assigned tasks)
+
+Average completion time: under 2 minutes per action
+
+Reported issues: minor UI-visibility problems; no backend or logic errors detected
+
+These internal tests confirmed that the system is stable, responsive, and ready for external user testing once deployed.
+
+The feedback gathered from team observations will guide the next iteration, focusing on improving the chat interface and enhancing task visibility.
 
 ---
 

@@ -97,28 +97,6 @@ Our typography system ensures readability and brand consistency.
 
 ### **Integration in Product Interfaces**
 
-The **Paws & Walks** identity is consistently applied throughout the platform:
-
-- The **logo** is visible in the header and login screens.  
-- The **color palette** defines the interface elements such as buttons and alerts.  
-- **Typography** ensures a cohesive experience across all screens.  
-- The **slogan** appears in the landing page and marketing materials.
-
-**Example Screenshots:**  
-*(Replace these paths with your actual image URLs once uploaded to your repository.)*
-
-![Home Page](../assets/home_screenshot.png)  
-![Login Page](../assets/login_screenshot.png)  
-![Service Request Page](../assets/service_request.png)  
-![Profile Page](../assets/profile_screenshot.png)
-
----
-
-### **Summary**
-
-The **Corporate Image** of *Paws & Walks* unifies the visual and emotional identity of the project.  
-Through its minimalist logo, warm color palette, and friendly typography, the brand communicates its core values — **trust, care, and connection** — creating a reliable space for pet owners and caregivers alike.
-
 ---
 
 ## 3. Repository

@@ -41,14 +41,6 @@ Show the improved **Relational Database Schema (RDS)**, including tables, keys, 
 
 ---
 
-## 2. Corporate Image
-Provide all brand identity elements integrated into your MVP.
-
-**Logo:** *(Insert image)*  
-**Slogan:** “…”  
-**Color Palette:** *(Show hex codes or swatches)*  
-**UI Evidence:** *(Insert screenshots showing brand integration)* 
-
 ## **2. Corporate Image**
 
 ### **Brand Identity**

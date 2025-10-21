@@ -60,7 +60,8 @@ Our brand identity evokes empathy, warmth, and professionalism while maintaining
 
 ## **Logo**
 
-![Paws & Walks Logo](../assets/Logo_PW.jpeg)
+![Paws & Walks Logo]
+![Logo_PW](https://github.com/user-attachments/assets/9bf98bfc-e17e-42e2-af10-0986f946b6bc)
 
 Our logo combines the figures of a **dog and a cat** in a minimalist, continuous line that symbolizes connection and harmony between pets and humans.  
 Its simple geometry and balanced proportions make it easily adaptable across digital and printed materials (website, social media, documentation, etc.).

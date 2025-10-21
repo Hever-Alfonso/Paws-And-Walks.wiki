@@ -252,7 +252,7 @@ Responses were collected informally and discussed collaboratively to identify im
 ### **4.7 Results and Analysis**
 
 The usability test was conducted **internally by the project team members**, since *Paws & Walks* has not yet been deployed to external users.
-Each member participated in both roles — as a **pet owner** and as a **caregiver** — to simulate realistic interactions and evaluate the platform’s overall usability from different perspectives.
+Each member participated in both roles (as a **pet owner** and as a **caregiver**) to simulate realistic interactions and evaluate the platform’s overall usability from different perspectives.
 
 **Strengths Identified**
 

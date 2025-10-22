@@ -126,6 +126,14 @@ Our typography system ensures readability and brand consistency.
 
 ### **Integration in Product Interfaces**
 
+The **Paws & Walks** identity is consistently applied
+
+![PW](https://github.com/user-attachments/assets/b033f673-dc4b-4c9c-9bcf-c9e1fe9661f2)
+
+- The **logo** is visible.  
+- The **color palette** defines the interface elements.
+- **Typography** ensures a cohesive experience.
+
 ---
 
 ## 3. Repository

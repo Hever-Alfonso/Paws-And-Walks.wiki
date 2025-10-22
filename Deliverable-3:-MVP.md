@@ -1,15 +1,25 @@
 ## 1. Architecture & Data
 
 ### 1.1 Deployment Diagram
-Provide your improved **Deployment Diagram** for this sprint.  
-Explain any updates or changes, and mention the technologies, tools, or versions used for each node.
+The Deployment Diagram illustrates how the system’s main components interact within the Paws & Walks architecture.
+It shows the integration between the Django web application, its internal apps, the database, static/media servers, and external APIs used to enhance functionality.
+
+#### Technologies used:
+
+* Frontend: HTML, CSS, Bootstrap 5, JavaScript
+* Backend: Django Framework (Python 3.13), Gunicorn/uWSGI as WSGI server
+* Database: SQLite (development) and PostgreSQL (production)
+* AI Integration: OpenAI API (GPT-4 / GPT-3.5 models via aiassistant module)
+* Hosting: Localhost for development, planned deployment on Heroku
+* Static & Media Files: Served through Django’s file server (/static, /media)
+* Version Control: GitHub (team collaboration and commit conventions)
+
 
 **Diagram:**  
 <img width="900" height="753" alt="deployment diagram v2" src="https://github.com/user-attachments/assets/00c100b6-a223-42d1-b560-779e171fc567" />
 
 **Changes made:**  
-- ...  
-- ...
+- Ai assistant integration with OpenAI
 
 ---
 

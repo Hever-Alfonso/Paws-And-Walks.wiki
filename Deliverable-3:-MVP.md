@@ -24,19 +24,26 @@ It shows the integration between the Django web application, its internal apps, 
 ---
 
 ### 1.2 Component Diagram
-Present the updated **Component Diagram**, describing software modules, their dependencies, and interactions.
+This diagram illustrates the main modules of the Pet Care Platform and their dependencies. The core components being: Authentication & Registration, User Management, Service Management, Search & Matching, and Reviews & Ratings and how they interact to deliver the platform’s complete functionality. Additionally, the system connects with external services such as email, data storage, and APIs.
 
 **Diagram:**  
-*(Insert image or link to the diagram here)*  
+<img width="900" height="600" alt="component diagram v2" src="https://github.com/user-attachments/assets/c3bf312f-bd96-4b04-bc08-9803faf9dd23" /> 
 
 **Module Descriptions:**  
-- Module 1 – …  
-- Module 2 – …  
+
+* Authentication & Registration – Login and signup management
+* User Management – User profiles and data
+* Service Management – Service setup and requests
+* Search & Matching – Find and filter sitters
+* Reviews & Ratings – Feedback and reputation
+* AI Assistant & Chatbot – Conversational user support
+* Email Service (External) – Email notifications and verification
+* Database / Data Storage (External) – Persistent data storage
+* OpenAI API / GPT Integration (External) – AI-powered responses 
 
 **Changes made:**  
-- ...  
-- ...
-
+* AI Assistant & Chatbot: conversational support and user interaction.
+* New external integration: OpenAI API / GPT Integration – powers the chatbot.
 ---
 
 ### 1.3 Data Model

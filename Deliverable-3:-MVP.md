@@ -5,7 +5,7 @@ Provide your improved **Deployment Diagram** for this sprint.
 Explain any updates or changes, and mention the technologies, tools, or versions used for each node.
 
 **Diagram:**  
-*(Insert image or link to the diagram here)*  
+<img width="900" height="753" alt="deployment diagram v2" src="https://github.com/user-attachments/assets/00c100b6-a223-42d1-b560-779e171fc567" />
 
 **Changes made:**  
 - ...  

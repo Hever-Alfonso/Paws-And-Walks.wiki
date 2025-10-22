@@ -302,8 +302,31 @@ The MVP has been validated as a **functional and user-friendly platform**, ready
 ## 5. Project Management
 
 ### 5.1 Backlog
-Include updated requirements with acceptance criteria, status, assigned tasks, and responsible members.  
-*(Insert table or link to GitHub Projects board)*
+During this sprint, the project backlog was updated to include new functionalities related to the integration of the **AI chat assistant** and improvements in the user experience.  
+The following changes and additions were made:
+
+1. **New User Stories Added**
+   - **User Story #11:** Register Pet Information for AI Chat – allows users to input their pet’s details (name, age, breed, type, and weight) before starting the AI chat.  
+   - **User Story #7:** Start AI Chat Session with Pet Context – ensures the chat uses the stored pet data to provide personalized responses.  
+   - **User Story #8:** Analyze Pet Weight and Give Feedback – enables the AI to evaluate if the pet’s weight is ideal according to its breed and age.  
+   - **User Story #9:** General Pet Care Question Handling – allows the AI to respond to open-ended questions about pet care, nutrition, and behavior.
+
+
+2. **Priority and Responsibility Updates**
+   - Each new AI-related story was assigned to a specific team member based on their role:
+     - **Sebastián Rodríguez Bayona:** Frontend integration for pet data form.  
+     - **Hever Alfonso:** AI backend connection and API management.  
+     - **Sofía Vélez:** Data model and AI logic for health evaluation.  
+     - **Moisés Vergara:** Chat enhancement and natural language handling.  
+   - Priorities were defined using the **MoSCoW method**, emphasizing AI chat setup as **Must Have** for the MVP.
+
+3. **General Improvements**
+   - Added descriptions and acceptance criteria for all user stories.  
+   - Updated the GitHub Project Board to reflect the current progress.  
+   - Improved task clarity and alignment between frontend, backend, and AI modules.
+
+These updates ensure that the backlog accurately represents the current project scope and supports the MVP’s objective: delivering a functional and intelligent platform that connects pet owners with caregivers through an AI-enhanced experience. 
+*https://github.com/users/Hever-Alfonso/projects/2/views/1*
 
 ### 5.2 Weekly Meetings
 

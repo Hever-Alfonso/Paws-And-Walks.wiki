@@ -4,7 +4,7 @@
 The Deployment Diagram illustrates how the system’s main components interact within the Paws & Walks architecture.
 It shows the integration between the Django web application, its internal apps, the database, static/media servers, and external APIs used to enhance functionality.
 
-#### Technologies used:
+**Technologies used:**
 
 * Frontend: HTML, CSS, Bootstrap 5, JavaScript
 * Backend: Django Framework (Python 3.13), Gunicorn/uWSGI as WSGI server

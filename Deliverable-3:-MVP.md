@@ -111,7 +111,7 @@ Our color palette conveys friendliness, reliability, and calmness — key traits
 | **Soft Beige** | `#F6F1E7` | Background tone symbolizing warmth and simplicity. |
 | **Charcoal Black** | `#2E2E2E` | Main text and typography for strong contrast and readability. |
 | **Warm Brown** | `#A47551` | Accent color representing natural connection and trust. |
-| **Sage Green** | `#8DA47E` | Secondary color for highlights and buttons, symbolizing calm and care. |
+| **White** | `#FFFFFF` | Secondary color for highlights and buttons, symbolizing calm and care. |
 
 ---
 

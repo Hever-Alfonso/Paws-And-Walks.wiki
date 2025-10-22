@@ -132,6 +132,10 @@ The **Paws & Walks** identity is consistently applied
 
 ![PW2](https://github.com/user-attachments/assets/86320d8e-0678-4901-b8c2-c71839e6acd7)
 
+![PW3](https://github.com/user-attachments/assets/517e03e7-65ac-4cba-a99f-dd86a0920188)
+
+![PW4](https://github.com/user-attachments/assets/45f4b6c9-5952-4a9a-8515-b82c58faeb70)
+
 - The **logo** is visible.  
 - The **color palette** defines the interface elements.
 - **Typography** ensures a cohesive experience.

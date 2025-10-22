@@ -119,8 +119,8 @@ Our color palette conveys friendliness, reliability, and calmness — key traits
 
 Our typography system ensures readability and brand consistency.
 
-- **Headings:** *Pacifico Regular* — friendly and approachable.  
-- **Body Text:** *Avenir Book* — clean and modern, ideal for long text and UI components.
+- **Headings:** *Poppins* — friendly and approachable.  
+- **Body Text:** *Open sans* — clean and modern, ideal for long text and UI components.
 
 ---
 

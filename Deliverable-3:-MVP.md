@@ -47,14 +47,26 @@ This diagram illustrates the main modules of the Pet Care Platform and their dep
 ---
 
 ### 1.3 Data Model
-Show the improved **Relational Database Schema (RDS)**, including tables, keys, and relationships.
+The model defines the logical structure of platform, organizing essential data about users, pets, sitters, services, and interactions. It connects entities to support service requests, scheduling, pricing, reviews, and communication between users.
+
+**Main entities:**
+
+* User – stores user credentials and profile info.
+* Pet – contains pet details and ownership.
+* SitterProfile – sitter information and ratings.
+* ServiceRequest – links owners, sitters, and pets for service bookings.
+* ServicePricing – defines service types and costs.
+* TimeBlock – sitter availability schedule.
+* Rating – feedback and review data.
+* ChatConversation – records communication sessions.
+* ChatMessage – individual chat messages.
 
 **Diagram:**  
-*(Insert image or link to the diagram here)*  
+<img width="700" height="1000" alt="data model v2" src="https://github.com/user-attachments/assets/d6404248-bf84-4fdd-a3df-143520ca4c64" />
 
 **Changes made:**  
-- ...  
-- ...
+* Added ChatConversation and ChatMessage entities to support messaging between users and the AI assistant.
+* Extended relationships among User, SitterProfile, and Rating for better tracking of feedback and service interactions.
 
 ---
 

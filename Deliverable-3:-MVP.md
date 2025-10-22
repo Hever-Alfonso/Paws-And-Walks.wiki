@@ -124,7 +124,7 @@ Our typography system ensures readability and brand consistency.
 
 ---
 
-### **Integration in Product Interfaces**
+### **Integration**
 
 The **Paws & Walks** identity is consistently applied
 

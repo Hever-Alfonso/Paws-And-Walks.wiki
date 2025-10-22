@@ -480,16 +480,4 @@ After completing the Sprint Review for **Deliverable 3 (MVP)**, the team conduct
 ---
 
 **Summary:**  
-This retrospective allowed the team to identify clear priorities for continuous improvement. The integration of the AI module represented a major milestone for the MVP, and the team agreed to focus future efforts on automation, analytics, and consistent documentation to improve performance and maintainability across all project components.  
-
----
-
-## 6. Sprint Review
-
-Summarize the Sprint Review activities:
-
-1. **Team Pitch** – delivered by one team member.  
-2. **Demo of Functionality** – show key features developed in this sprint.  
-3. **Highlight** the highest-value requirements implemented for the final product.  
-
-*(Add screenshots, demo video link, or summary table.)*
+This retrospective allowed the team to identify clear priorities for continuous improvement. The integration of the AI module represented a major milestone for the MVP, and the team agreed to focus future efforts on automation, analytics, and consistent documentation to improve performance and maintainability across all project components.

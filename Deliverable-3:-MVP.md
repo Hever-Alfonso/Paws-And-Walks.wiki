@@ -309,7 +309,7 @@ Include updated requirements with acceptance criteria, status, assigned tasks, a
 
 # Project Management
 
-## Meeting date: October 10, 2025
+## Meeting date: October 21, 2025
 
 The team held an internal meeting to define priorities for **Deliverable 3 (MVP)**, focusing on the integration of **AI features**, usability improvements, and documentation updates. Each member was assigned responsibilities aligned with their previous work while incorporating new sprint goals.
 
@@ -323,7 +323,7 @@ The team held an internal meeting to define priorities for **Deliverable 3 (MVP)
 This meeting helped the team align goals, clarify responsibilities, and ensure a smooth delivery of the MVP with the new AI component fully integrated.
  
 
-*(Attach screenshots or meeting notes as needed.)*
+*<img width="391" height="833" alt="image" src="https://github.com/user-attachments/assets/f264953a-c2ee-4f17-9fa7-3176ef6ac3ea" />*
 
 ## Weekly Meetings
 
